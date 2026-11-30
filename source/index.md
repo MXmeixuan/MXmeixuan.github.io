@@ -64,3 +64,13 @@ toc: false
 
 
 See the [Publications](/publications/) page for updates.
+
+## Academic Services
+
+* **Conference Reviewer**
+  * Pacific Asia Conference on Information Systems (PACIS 2025)
+  * China Summer Workshop on Information Management (CSWIM 2024)
+
+* **Journal Reviewer**
+  * Management Decision
+  * Humanities and Social Sciences Communications
