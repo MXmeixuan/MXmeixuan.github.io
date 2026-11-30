@@ -16,7 +16,13 @@ toc: false
 
 ## Education and Research Experience
 
-Details will be updated.
+* **09/2025 - 09/2026** &nbsp; Visiting Ph.D. Student, Business School, National University of Singapore, Singapore (Advisor: **Prof. Thompson Sian Hin Teo**).
+
+* **09/2023 - Present** &nbsp; Ph.D. Candidate, School of Economics and Management, Beihang University, China (Advisor: **Prof. Zhong Yao**).
+
+* **09/2020 - 06/2023** &nbsp; Master's Degree, School of Economics, Tianjin University of Finance and Economics, China.
+
+* **09/2015 - 06/2019** &nbsp; Bachelor's Degree, School of Sciences, Hebei University of Science and Technology, China.
 
 ## Selected Publications
 
