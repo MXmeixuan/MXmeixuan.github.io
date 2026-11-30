@@ -1,9 +1,7 @@
 ---
-title: Teching
+title: Teaching
+layout: post
+toc: false
 ---
 
-## Teching
-
-### Lecture 1
-
-### Lecture 2
+Teaching information will be updated.
