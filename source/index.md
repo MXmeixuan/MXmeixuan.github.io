@@ -26,7 +26,7 @@ toc: false
 
 ## Selected Publications
 
-### Journal Articles
+### Journal Articles (\* Corresponding author.)
 
 1. ***Li, M.***, Yao, Z.\*, & Kong, M. (2026). Competitive strategies of content platforms in self-operated e-commerce: An analysis based on consumer preference characteristics. *Technology in Society*, 103392.
 
@@ -62,5 +62,5 @@ toc: false
 
 3. ***Li, M.***, & Yao, Z.\* (2023). User Scale, Cross-border Innovation and Platform Competition: A Perspective Based on Platform Stratification. Chinese Association for Information Systems (CNAIS). **(Poster Presentation)**
 
-\* Corresponding author.
+
 See the [Publications](/publications/) page for updates.
