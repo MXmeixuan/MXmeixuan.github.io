@@ -74,3 +74,18 @@ See the [Publications](/publications/) page for updates.
 * **Journal Reviewer**
   * Management Decision
   * Humanities and Social Sciences Communications
+ 
+## Honors & Awards
+
+* **2025:** China Scholarship Council (CSC) Fellowship for the Joint Ph.D. Program.
+* **2022:** National Scholarship, Tianjin University of Finance and Economics.
+* **2021:** National Scholarship, Tianjin University of Finance and Economics.
+* **2021:** Second Prize in the National College Mathematics Ability Challenge.
+* **2020:** First-Class Academic Scholarship, Tianjin University of Finance and Economics.
+* **2019:** Outstanding Graduate of Hebei Province.
+* **2018:** Second Prize in the Hebei Province College Student Mathematics Competition.
+* **2018:** Third Prize in the National College Student Mathematics Competition.
+* **2018:** Second-Class Academic Scholarship, Hebei University of Science and Technology.
+* **2017:** Outstanding Student Leader, Hebei University of Science and Technology.
+* **2017:** Second-Class Academic Scholarship, Hebei University of Science and Technology.
+* **2017:** Merit Student, Hebei University of Science and Technology.
