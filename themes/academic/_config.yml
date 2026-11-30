@@ -1,8 +1,8 @@
 favicon:
   small: /images/logo-academic.jpg
   medium: /images/logo-academic.jpg
-  apple_touch_icon: /images/apple-touch-icon-academic.png
-  safari_pinned_tab: /images/profile-placeholder.svg
+  apple_touch_icon: /images/logo-academic.jpg
+  safari_pinned_tab: /images/logo-academic.jpg
 
 logo: /images/logo-academic.jpg
 
