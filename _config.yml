@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Lei's Homepage
+title: Meixuan Li's Homepage
 subtitle: ''
-description: ''
+description: 'Academic homepage of Meixuan Li'
 keywords:
-author: Lei Li
+author: Meixuan Li
 language: en
-timezone: ''
+timezone: 'Asia/Shanghai'
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://example.com/child' and root as '/child/'
-url: http://example.com
+url: https://mxmeixuan.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
@@ -98,13 +98,10 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-# theme: academic
+theme: academic
 # theme: next
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
-  type: git
-  repo: git@github.com:lileitech/lileitech.github.io.git # https://bitbucket.org/JohnSmith/johnsmith.bitbucket.io
-  branch: gh-pages
-  message:
+  type: ''
