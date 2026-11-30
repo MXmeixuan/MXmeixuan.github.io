@@ -4,7 +4,7 @@ favicon:
   apple_touch_icon: /images/apple-touch-icon-academic.png
   safari_pinned_tab: /images/profile-placeholder.svg
 
-logo: /images/logo-academic.png
+logo: /images/logo-academic.jpg
 
 icon: /images/icon-spider.png
 icon_menu: /images/icon-menu.png
@@ -14,7 +14,7 @@ blog:
 
 author:
   name: Meixuan Li
-  face: /images/profile-placeholder.svg
+  face: /images/meixuan.jpg
   field: ''
   institution: ''
   email: ''
