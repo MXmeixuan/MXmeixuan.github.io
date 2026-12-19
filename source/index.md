@@ -42,6 +42,8 @@ toc: false
 
 7. Fang, L.\*, & ***Li, M.*** (2022). Interconnection, Exclusive Behavior and Platform Competition. *R&D Management*, 34(6), 42–54. (In Chinese)
 
+8. Qi, Z., **Li, M.**, Meng, L., Qi, X., Ma, Y., Hu, M., Yu, H., & Yang, Q. (2027). Beyond Importance Alone: Importance- and Coverage-Aware Replay for Federated Class-Incremental Learning. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2027. In submission.
+
 
 ### Working Papers
 
@@ -61,6 +63,8 @@ toc: false
 2. ***Li, M.***, & Yao, Z.\* (2024). Coordinated Investment in Integration Tools and First-Party Content: Strategies for Competing Platforms. China Workshop on Economics of Information Systems Theory (CWEIST). **(Oral Presentation)**
 
 3. ***Li, M.***, & Yao, Z.\* (2023). User Scale, Cross-border Innovation and Platform Competition: A Perspective Based on Platform Stratification. Chinese Association for Information Systems (CNAIS). **(Poster Presentation)**
+
+4. ***Li, M.***, Qi, Z., Zhou, S., Li, L., Qi, X., & Meng, L. (2027). Who Should Contribute What? Snowdrift Game‑Based Aggregation for xxx in xxx Federated Prompt Learning. CVPR 2027 Conference, in submission.
 
 
 See the [Publications](/publications/) page for updates.
