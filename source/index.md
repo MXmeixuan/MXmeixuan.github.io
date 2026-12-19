@@ -64,7 +64,7 @@ toc: false
 
 3. ***Li, M.***, & Yao, Z.\* (2023). User Scale, Cross-border Innovation and Platform Competition: A Perspective Based on Platform Stratification. Chinese Association for Information Systems (CNAIS). **(Poster Presentation)**
 
-4. ***Li, M.***, Qi, Z., Zhou, S., Li, L., Qi, X., & Meng, L. (2027). Who Should Contribute What? Snowdrift Game‑Based Aggregation for XXX in XXX Federated Prompt Learning. CVPR 2027 Conference, in submission.
+<!-- 4. ***Li, M.***, Qi, Z., Zhou, S., Li, L., Qi, X., & Meng, L. (2027). Who Should Contribute What? Snowdrift Game‑Based Aggregation for XXX in XXX Federated Prompt Learning. CVPR 2027 Conference, in submission. -->
 
 
 See the [Publications](/publications/) page for updates.
